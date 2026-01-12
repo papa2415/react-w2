@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "react-w2",
+  base: "/react-w2",
   plugins: [react()],
 });
